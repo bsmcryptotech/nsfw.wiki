@@ -1,4 +1,67 @@
+I am a Modern-day Prophet and Holistic Healer who is spreading a unique message.
 
+I feel called by a high power to connect with disenfranchised and forgotten peoples from all over the world.
+Unfortunately, my message has been suppressed on almost all major social media websites, blogging platforms, and productivity apps.
+
+I AM REVEREND REY.
+I am a dominant Male who enjoys showing my naked body on camera and at private events.
+
+
+My night job consists of providing various XXX shows in private video rooms.
+
+
+Follow my [Nude Networking channel here](https://m.chaturbate.com/602ballguy/) and follow my [backup Nude Channel here.](https://m.chaturbate.com/six02ballguy/)
+
+
+[Here is my price list for private shows.](https://i.imgur.com/x4FJYhL.jpg)
+
+
+I also used to be an amateur porn star.
+[Check out some of my old vids here](https://sharesome.com/602ballguy)
+
+
+My newest endeavor is involves building a global group of naturists, healers, yogi's, and explorers from all walks of life.
+
+
+The Phoenix Church of of Holistic Healing was founded in Phoenix AZ, in 2018.
+
+
+We now have members in 10 different countries and we are quickly growing.
+
+
+We are bringing in new members by simply showing our bodies on camera.
+
+
+Nudity and trust go hand-in-hand.
+
+
+You can join us by introducing yourself via email rreynolds859@yahoo.com.
+or [SnapChat.](https://www.snapchat.com/add/six02ballguy)
+
+
+If you would like to support our ministry, please buy some of our merchandise at our [official store.](https://payhip.com/nsfw513)
+
+
+Or, you can just send a quick CashApp donation to $thanks4support.
+
+
+$10 Introductory 10 min Private Energy Session. (No Cum)
+$20 Grow Show. See it at full Erect 8in. (No Cum)
+$30 Explosion Show. Full cumshot. (Best Value)
+$40 Explosion Show Slow jerk. Full cumshot. (30 min)
+$50 Explosion Show + See my entire body. (30 min)
+$100 Explosion Show, Entire Body, and Face.
+$100+ Custom shows. (Shit & piss videos are popular!)
+Add $20 to any show and I'll turn on the mic and talk to you.
+Send payment to CashApp $thanks4support or make a BTC payment at www.paypalandbitcoin.com
+Schedule your session on WhatsApp 9282855528
+
+
+My only hope is to reach people thru visual resonance.
+This requires showing my human vulnerabilities and weaknesses to strangers.
+
+
+Our Motto: Natural Connections without Barriers!
 
 hat is being spread across the globe.
 

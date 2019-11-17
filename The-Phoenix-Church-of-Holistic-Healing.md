@@ -1,3 +1,37 @@
+Welcome to the official fundraiser for the Phoenix Church of Holistic Healing.
+
+Thank you for supporting our newest ministry, The Gospel of Nude Connection.
+
+We are the fastest growing underground community in the world.
+
+If you like to celebrate natural connections without barriers, you are in the right place!
+
+As you may know, Chaturbate and other websites have impeded our growth by restricting our accounts.
+
+This is because we believe in privacy and the freedom do express ourselves the way WE WANT TO!
+
+The only way to accomplish this is by hosting our own website in a jurisdiction that respects the right to free expression.
+
+We currently have 90% of the code we need to deploy the site properly.
+
+We are collecting donations to:
+
+Make security upgrades our website.
+Make UI enhancements to the frontend.
+Integrate live streaming capabilities.
+Host it on a secure, offshore server.
+Pay for ads on forums to build membership numbers. 
+
+The new website will have:
+
+Live private video chat. (No more busllshit from Chaturbate or the others.)
+On-site verifications. (No more fake pics, catfish, scammers, time wasters.)
+Built-in monetization. (Make money from your content.)
+100% discreet. (No more sharing your nude pics and vids on 1,000s of random sites.
+
+If you have any questions or would like to see pics, vids, and live shows, contact our leader, Reverend Rey at rreynolds859@yahoo.com.
+
+
 
 
 

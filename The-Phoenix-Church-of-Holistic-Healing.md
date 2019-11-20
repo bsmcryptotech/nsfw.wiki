@@ -1,3 +1,9 @@
+The Phoenix Church of Holistic Healing is for anyone who loves the idea of connecting with a group of discreet adults. 
+We are non-religious, non-political, organization whose mission is to connect free spirits from across the globe.
+Learn about our core beliefs here and ministry. https://pastelink.net/14dhn
+We have levels of participation from simple voyeurism to wild orgy parties. 
+Every, single member of the private groups has been personally (live video) verified by me or has made a donation to our fundraiser.
+You will never have to worry about a catfish or scammer again.
 Welcome to the official fundraiser for the Phoenix Church of Holistic Healing.
 
 Thank you for supporting our newest ministry, The Gospel of Nude Connection.

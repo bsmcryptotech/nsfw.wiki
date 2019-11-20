@@ -10,6 +10,8 @@ Thank you for supporting our newest ministry, The Gospel of Nude Connection.
 
 We are the fastest growing underground community in the world.
 
+Welcome to human connections without barriers.
+
 If you like to celebrate natural connections without barriers, you are in the right place!
 
 As you may know, Chaturbate and other websites have impeded our growth by restricting our accounts.

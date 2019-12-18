@@ -109,3 +109,50 @@ In exchange, I'm willing to provide various services and assistance.
 Running errands, workout partner, car washes, massages, and any other needs you may have.
 Since I know you want to see a pic, here is a gift https://gfycat.com/brilliantuntriedboto
 
+
+
+Greetings. I'm Reverend Rey. 
+I'm 39 years old, 5 ft 9 in, and a solid 230 lbs.
+I host in Midtown Phoenix 7 days a week.
+My day starts at 7 am and I take my last client at 9 pm.
+My relaxation sessions include an incredible massage, stretching and good energy.
+I won't be in town long, so hit me up today.
+
+
+Response
+
+
+Thanks for responding.
+I'm Reverend Rey, the travelling holistic healer.
+I'm Black. 39 yrs old. 5ft 9in. 230lbs.
+I'm hosting relaxation massages at my private location in Midtown Phoenix.
+It's in a big office building with off street parking. Super discreet.
+There is no shower here, so please come clean and ready!
+
+
+Here is my gallery website. http://reycash.escorts.biz/
+All my photos and prices are there.
+Here are a few videos I made for my congregation.
+https://gfycat.com/compassionatebasicattwatersprairiechicken-nude-yoga-phoenix-penis-dick-bbc
+https://gfycat.com/responsiblewellinformedantarcticfurseal
+https://gfycat.com/flashyjointgypsymoth-massage-table-safe-sex-condom-durex-oral
+If you are truly serious about meeting me, email or text me at rreynolds859@yahoo.com or 4804097572.
+Tell me what you are looking for and when you can come.
+No endless emails/texts please. 
+I'm real, showered, and ready to meet you.
+Rey
+
+
+Any sexual contact we may have is a private act between two consenting adults 
+You are paying for my time and use of my studio.
+Do not ask me any sexual questions until you have reserved your appointment time.
+A $10 CashApp deposit puts you on my calendar.
+
+
+I we have any sexual c
+I don't have a license.
+My massages are only to help you relax, not cure any condition.
+Anything that happens is between consenting adults.
+
+
+

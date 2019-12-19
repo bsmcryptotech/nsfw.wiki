@@ -1,3 +1,11 @@
+
+
+There are many levels of participation in the Phoenix Church of Holistic Healing.
+The only sub-group in the organization where you can actually have sex with other members and experience orgasms is the Exploration Room.
+Once we are recognized as an official church, our sexual activities will be protected under the right to exercise religious freedom.
+Until then, we will keep our fucking and sucking a secret!
+The current cost to join the Exploration Room is below:
+(As membership numbers increase, so will the price to join us.)
 The Phoenix Church of Holistic Healing is for anyone who loves the idea of connecting with a group of discreet adults. 
 We are non-religious, non-political, organization whose mission is to connect free spirits from across the globe.
 Learn about our core beliefs here and ministry. https://pastelink.net/14dhn
